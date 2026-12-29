@@ -1,0 +1,6 @@
+{
+  "name": "Kavach",
+  "description": "Multilingual cybersecurity defense suite with URL, message, app, payment, password, and OTP analyzers, digital safety guides, helpline directory, fraud complaint assistant, and feedback system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
